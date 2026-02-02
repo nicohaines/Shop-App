@@ -1,0 +1,8 @@
+**Nicolas Haines**
+
+For my undergraduate degree, I majored in Music Business with a concentration in music technology. While I didn’t take formal computer or programming courses at the time, I actively scripted and designed games as a hobby. After graduating, I applied for an internship that evolved into my current role as a Web Content Specialist. In this role, I developed a strong interest in front-end web development, designing and formatting HTML/CSS for website pages and newsletter mailers, as well as testing and deploying visual and dynamic programming updates on a live site. Overall, I have hands-on experience with HTML, CSS, and JavaScript. I am now a graduate student in Computer Science and have taken Cybersecurity and Programming & Data Structures, with Web Server Programming and Web & Database Programming this semester.
+
+My goals for this course and the semester overall are to reinforce my existing knowledge through a formal, step-by-step education of web development processes and languages, even if that means revisiting familiar material. While I’m comfortable modifying existing web projects, I’m looking to build a more complete understanding of creating and deploying projects from the ground up. I plan to apply what I learn to my professional work, personal projects, and collaborative applications I hope to build with my brother. This semester is an opportunity for me to gain a more thorough and comprehensive perspective on best practices, and I’m excited to strengthen my foundation while learning something new.
+
+![Picture](https://media.licdn.com/dms/image/v2/C4D03AQGEnd2ce2e6pw/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1607020389414?e=1771459200&v=beta&t=zhqpfyTn6deIath0s23rpcKZWc2Gjz39cQzZiO_cBhI)
+
