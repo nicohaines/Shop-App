@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopHub - Your Online Store</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+
+    </style>
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar is-light">
+        <div class="navbar-brand">
+            <a class="navbar-item" href="#">
+                <strong style="color: #667eea; font-size: 1.3rem;">ShopHub</strong>
+            </a>
+        </div>
+
+        <div class="navbar-menu">
+            <div class="navbar-start">
+                <a class="navbar-item">Home</a>
+                <a class="navbar-item">Shop</a>
+                <a class="navbar-item">About</a>
+                <a class="navbar-item">Contact</a>
+            </div>
+
+            <div class="navbar-end">
+                <div class="navbar-item">
+                    <div class="buttons">
+                        <button class="button is-light" onclick="toggleCart()">
+                            <span class="cart-icon">
+                                🛒
+                                <span class="cart-badge" id="cartCount">0</span>
+                            </span>
+                        </button>
+                        <button class="button is-primary">
+                            <strong>Sign in</strong>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero is-medium">
+            <div class="hero-body">
+                <div class="container has-text-centered">
+                    <h1 class="title is-1">Welcome to ShopHub</h1>
+                    <p class="subtitle">Discover amazing products at unbeatable prices</p>
+                    <button class="button is-white is-medium"
+                        onclick="document.getElementById('products').scrollIntoView({behavior: 'smooth'})">
+                        Shop Now
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section class="section">
+            <div class="container">
+                <h2 class="title is-2 has-text-centered">Featured Products</h2>
+
+                <div class="columns is-multiline" id="products">
+                    <!-- Product 1 -->
+                    <div class="column is-one-quarter-desktop is-one-third-tablet is-half-mobile">
+                        <div class="card product-card">
+                            <div class="product-image">📱</div>
+                            <div class="product-content">
+                                <p class="product-title">Wireless Headphones</p>
+                                <p class="product-price">$79.99</p>
+                                <p class="product-description">Premium sound quality with noise cancellation and 30-hour
+                                    battery life.</p>
+                                <button class="button is-primary is-fullwidth add-to-cart-btn"
+                                    onclick="addToCart('Wireless Headphones', 79.99)">
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="column is-one-quarter-desktop is-one-third-tablet is-half-mobile">
+                        <div class="card product-card">
+                            <div class="product-image">⌚</div>
+                            <div class="product-content">
+                                <p class="product-title">Smart Watch</p>
+                                <p class="product-price">$199.99</p>
+                                <p class="product-description">Track your fitness, receive notifications, and stay
+                                    connected on the go.</p>
+                                <button class="button is-primary is-fullwidth add-to-cart-btn"
+                                    onclick="addToCart('Smart Watch', 199.99)">
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="column is-one-quarter-desktop is-one-third-tablet is-half-mobile">
+                        <div class="card product-card">
+                            <div class="product-image">💻</div>
+                            <div class="product-content">
+                                <p class="product-title">USB-C Hub</p>
+                                <p class="product-price">$49.99</p>
+                                <p class="product-description">7-in-1 hub with multiple ports to expand your device
+                                    connectivity.</p>
+                                <button class="button is-primary is-fullwidth add-to-cart-btn"
+                                    onclick="addToCart('USB-C Hub', 49.99)">
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="column is-one-quarter-desktop is-one-third-tablet is-half-mobile">
+                        <div class="card product-card">
+                            <div class="product-image">🔋</div>
+                            <div class="product-content">
+                                <p class="product-title">Power Bank</p>
+                                <p class="product-price">$39.99</p>
+                                <p class="product-description">20000mAh capacity with fast charging for all your
+                                    devices.</p>
+                                <button class="button is-primary is-fullwidth add-to-cart-btn"
+                                    onclick="addToCart('Power Bank', 39.99)">
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 5 -->
+                    <div class="column is-one-quarter-desktop is-one-third-tablet is-half-mobile">
+                        <div class="card product-card">
+                            <div class="product-image">📷</div>
+                            <div class="product-content">
+                                <p class="product-title">Webcam Pro</p>
+                                <p class="product-price">$89.99</p>
+                                <p class="product-description">4K ultra HD webcam with auto-focus and built-in
+                                    microphone.</p>
+                                <button class="button is-primary is-fullwidth add-to-cart-btn"
+                                    onclick="addToCart('Webcam Pro', 89.99)">
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 6 -->
+                    <div class="column is-one-quarter-desktop is-one-third-tablet is-half-mobile">
+                        <div class="card product-card">
+                            <div class="product-image">🎧</div>
+                            <div class="product-content">
+                                <p class="product-title">Gaming Headset</p>
+                                <p class="product-price">$129.99</p>
+                                <p class="product-description">Immersive surround sound with RGB lighting and wireless
+                                    connectivity.</p>
+                                <button class="button is-primary is-fullwidth add-to-cart-btn"
+                                    onclick="addToCart('Gaming Headset', 129.99)">
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 7 -->
+                    <div class="column is-one-quarter-desktop is-one-third-tablet is-half-mobile">
+                        <div class="card product-card">
+                            <div class="product-image">⌨️</div>
+                            <div class="product-content">
+                                <p class="product-title">Mechanical Keyboard</p>
+                                <p class="product-price">$159.99</p>
+                                <p class="product-description">RGB backlit mechanical switches with customizable
+                                    shortcuts.</p>
+                                <button class="button is-primary is-fullwidth add-to-cart-btn"
+                                    onclick="addToCart('Mechanical Keyboard', 159.99)">
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 8 -->
+                    <div class="column is-one-quarter-desktop is-one-third-tablet is-half-mobile">
+                        <div class="card product-card">
+                            <div class="product-image">🖱️</div>
+                            <div class="product-content">
+                                <p class="product-title">Wireless Mouse</p>
+                                <p class="product-price">$59.99</p>
+                                <p class="product-description">Precision tracking with ergonomic design and extended
+                                    battery life.</p>
+                                <button class="button is-primary is-fullwidth add-to-cart-btn"
+                                    onclick="addToCart('Wireless Mouse', 59.99)">
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="section has-background-light">
+            <div class="container">
+                <div class="columns is-centered">
+                    <div class="column is-half">
+                        <article class="box has-text-centered">
+                            <h2 class="title is-3">Subscribe to Our Newsletter</h2>
+                            <p class="mb-4">Get exclusive offers and updates delivered to your inbox</p>
+                            <div class="field is-grouped">
+                                <div class="control is-expanded">
+                                    <input class="input" type="email" placeholder="Enter your email">
+                                </div>
+                                <div class="control">
+                                    <button class="button is-primary">Subscribe</button>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Shopping Cart Modal -->
+    <div class="modal" id="cartModal">
+        <div class="modal-background" onclick="toggleCart()"></div>
+        <div class="modal-card">
+            <header class="modal-card-head">
+                <p class="modal-card-title">Shopping Cart</p>
+                <button class="delete" onclick="toggleCart()"></button>
+            </header>
+            <section class="modal-card-body">
+                <div id="cartItems"></div>
+                <div id="emptyCart" class="has-text-centered p-5">
+                    <p class="mb-4">Your cart is empty</p>
+                    <button class="button is-primary" onclick="toggleCart()">Continue Shopping</button>
+                </div>
+            </section>
+            <footer class="modal-card-foot">
+                <div class="is-fullwidth">
+                    <p class="mb-3">
+                        <strong>Total: </strong>
+                        <span class="is-size-5" style="color: #667eea;"><strong>$<span
+                                    id="cartTotal">0.00</span></strong></span>
+                    </p>
+                    <button class="button is-primary is-fullwidth mb-2">Proceed to Checkout</button>
+                    <button class="button is-light is-fullwidth" onclick="toggleCart()">Continue Shopping</button>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="columns">
+                <div class="column">
+                    <h5 class="title is-5">About Us</h5>
+                    <p>ShopHub is your trusted online marketplace for quality products at great prices.</p>
+                </div>
+                <div class="column">
+                    <h5 class="title is-5">Quick Links</h5>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Shop</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="column">
+                    <h5 class="title is-5">Customer Service</h5>
+                    <ul>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="column">
+                    <h5 class="title is-5">Follow Us</h5>
+                    <p>
+                        <a href="#" class="mr-2">Facebook</a> |
+                        <a href="#" class="mr-2">Twitter</a> |
+                        <a href="#" class="mr-2">Instagram</a>
+                    </p>
+                </div>
+            </div>
+            <hr>
+            <div class="has-text-centered">
+                <p>&copy; 2026 ShopHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <script>
+        createApp({
+            setup() {
+                const isMenuActive = ref(false);
+                const toggleMenu = () => {
+                    isMenuActive.value = !isMenuActive.value;
+                };
+                return { isMenuActive, toggleMenu };
+            }
+        }).mount("body")
+    </script>
+    <script>
+        let cart = [];
+
+        function addToCart(productName, price) {
+            cart.push({ name: productName, price: price });
+            updateCart();
+
+            // Show success notification
+            const notification = document.createElement('div');
+            notification.className = 'notification is-success';
+            notification.innerHTML = `<p>${productName} added to cart!</p>`;
+            notification.style.position = 'fixed';
+            notification.style.top = '20px';
+            notification.style.right = '20px';
+            notification.style.zIndex = '1000';
+            document.body.appendChild(notification);
+
+            setTimeout(() => notification.remove(), 2000);
+        }
+
+        function removeFromCart(index) {
+            cart.splice(index, 1);
+            updateCart();
+        }
+
+        function updateCart() {
+            const cartCount = document.getElementById('cartCount');
+            const cartItems = document.getElementById('cartItems');
+            const emptyCart = document.getElementById('emptyCart');
+            const cartTotal = document.getElementById('cartTotal');
+
+            cartCount.textContent = cart.length;
+
+            if (cart.length === 0) {
+                cartItems.innerHTML = '';
+                emptyCart.style.display = 'block';
+                cartTotal.textContent = '0.00';
+            } else {
+                emptyCart.style.display = 'none';
+                cartItems.innerHTML = cart.map((item, index) => `
+                    <div class="cart-item">
+                        <div>
+                            <p><strong>${item.name}</strong></p>
+                            <p class="has-text-grey">$${item.price.toFixed(2)}</p>
+                        </div>
+                        <button class="button is-danger is-small" onclick="removeFromCart(${index})">
+                            Remove
+                        </button>
+                    </div>
+                `).join('');
+
+                const total = cart.reduce((sum, item) => sum + item.price, 0);
+                cartTotal.textContent = total.toFixed(2);
+            }
+        }
+
+        function toggleCart() {
+            const cartModal = document.getElementById('cartModal');
+            cartModal.classList.toggle('is-active');
+        }
+
+        // Close cart when pressing Escape
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                const cartModal = document.getElementById('cartModal');
+                if (cartModal.classList.contains('is-active')) {
+                    toggleCart();
+                }
+            }
+        });
+    </script>
+</body>
+
+</html>
